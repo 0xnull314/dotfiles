@@ -1,0 +1,9 @@
+{
+    "custom/artix": {
+        "format": "",
+        "tooltip": true,
+        "tooltip-format": "Artix Linux — Launch Aplications",
+        "on-click": "rofi -show drun -show-icons -theme %HOME%/.config/rofi/launcher.rasi",
+        "on-click-right": "st-wl"
+    }
+}

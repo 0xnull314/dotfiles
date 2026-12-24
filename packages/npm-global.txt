@@ -1,0 +1,11 @@
+bash-language-server@5.8.1
+node-gyp@13.2.0
+nopt@10.0.1
+npm@12.2.3
+prettier@3.10.3
+pyright@1.1.414
+semver@7.8.6
+typescript-language-server@6.1.0
+typescript@5.9.2
+vscode-langservers-extracted@4.10.0
+yaml-language-server@2.0.0

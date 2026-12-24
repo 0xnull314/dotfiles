@@ -1,0 +1,24 @@
+* {
+    /* Everforest base (alineado con Hyprland/Hyprlock) */
+    background:         #141617;
+    background-alt:     #1e2326;
+    background-surface: #2d353b;
+    foreground:         #d3c6aa;
+    foreground-alt:     #9da9a0;
+    muted:              #7a8478;
+
+    selected:           #a7c080;
+    selected-text:      #141617;
+    accent:             #83c092;
+    accent-blue:        #7fbbb3;
+    urgent:             #e67e80;
+    warning:            #dbbc7f;
+
+    /* Aliases usados por los temas */
+    bg:                 @background;
+    bg-alt:             @background-alt;
+    bg-surface:         @background-surface;
+    fg:                 @foreground;
+    fg-alt:             @foreground-alt;
+    hl:                 @selected;
+}

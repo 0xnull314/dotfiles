@@ -1,0 +1,63 @@
+{
+    "group/system": {
+        "orientation": "horizontal",
+        "modules": [
+            "tray",
+            "wireplumber",
+            "backlight",
+            "cpu",
+            "memory",
+            "temperature",
+            "clock"
+        ]
+    },
+
+    "tray": {
+        "icon-size": 14,
+        "spacing": 8
+    },
+
+    "wireplumber": {
+        "format": "<span font_size='14pt'>{icon}</span> <span rise='1500'>{volume}%</span>",
+        "format-muted": "<span font_size='14pt'>󰝟</span> <span rise='1500'>mute</span>",
+        "format-icons": ["", "", ""],
+        "scroll-step": 5,
+        "on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
+        "on-click-right": "pavucontrol",
+        "tooltip-format": "{node_name} — {volume}%"
+    },
+
+    "backlight": {
+        "device": "intel_backlight",
+        "format": "<span font_size='14pt'>{icon}</span> <span rise='1500'>{percent}%</span>",
+        "format-icons": ["󰃞", "󰃟", "󰃠"],
+        "tooltip-format": "Bright: {percent}%",
+        "min-brightness": 1
+    },
+
+    "cpu": {
+        "interval": 3,
+        "format": "<span font_size='14pt'></span> <span rise='1500'>{usage}%</span>",
+        "tooltip": true
+    },
+
+    "memory": {
+        "interval": 5,
+        "format": "<span font_size='14pt'></span> <span rise='1500'>{percentage}%</span>",
+        "tooltip-format": "RAM: {used:0.1f}G / {total:0.1f}G"
+    },
+
+    "temperature": {
+        "thermal-zone": 4,
+        "critical-threshold": 80,
+        "interval": 5,
+        "format": "<span font_size='12pt'></span> <span rise='1500'>{temperatureC}°</span>",
+        "tooltip-format": "CPU Temp: {temperatureC}°C"
+    },
+
+    "clock": {
+        "format": "<span font_size='14pt'></span> <span rise='1500'>{:%H:%M}</span>",
+        "format-alt": "<span font_size='14pt'></span> <span rise='1500'>{:%d/%m}</span>",
+        "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>"
+    }
+}

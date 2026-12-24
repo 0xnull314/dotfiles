@@ -1,0 +1,2 @@
+#!/bin/sh
+/usr/sbin/sysctl -w vm.swappiness=10 vm.vfs_cache_pressure=50 >/dev/null 2>&1 || true

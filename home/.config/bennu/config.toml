@@ -1,0 +1,10 @@
+# Bennu application configuration
+rendering_backend = "gpu"
+search_content_indexing_enabled = true
+search_max_extract_bytes = 8388608
+
+[renderer_probe_cache]
+backend = "vulkan"
+rendering_gpu_preference = "gpu"
+version = 4
+wgpu_power_preference = "high"

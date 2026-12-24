@@ -1,0 +1,41 @@
+#!/usr/bin/env bash
+set -euo pipefail
+if pgrep -x rofi >/dev/null 2>&1; then
+  pkill -x rofi
+  exit 0
+fi
+options="\n󰍃\n\n\n"
+chosen="$(printf '%b' "$options" | rofi -dmenu -i -format i \
+  -theme "$HOME/.config/rofi/power.rasi" \
+  -theme-str 'element-text { font: "JetBrainsMono Nerd Font Mono 28"; }')" || exit 0
+case "$chosen" in
+0)
+  # hyprlock funciona en mango: usa ext-session-lock-v1, independiente de Hyprland
+  if command -v hyprlock >/dev/null 2>&1; then
+    exec hyprlock -c "$HOME/.config/mango/hyprlock.conf" --grace 0
+  elif command -v swaylock >/dev/null 2>&1; then
+    exec swaylock
+  else
+    loginctl lock-session 2>/dev/null || notify-send -u low "Bloqueo" "Instala hyprlock para bloquear la pantalla"
+  fi
+  ;;
+1)
+  # Salir de mango (antes hyprctl dispatch exit)
+  if command -v mmsg >/dev/null 2>&1; then
+    exec mmsg dispatch quit
+  elif command -v hyprshutdown >/dev/null 2>&1; then
+    exec hyprshutdown
+  else
+    exec loginctl terminate-session "$XDG_SESSION_ID"
+  fi
+  ;;
+2)
+  exec loginctl suspend
+  ;;
+3)
+  exec loginctl reboot
+  ;;
+4)
+  exec loginctl poweroff
+  ;;
+esac

@@ -1,0 +1,2 @@
+#!/bin/sh
+feh --no-fehbg --bg-fill '%HOME%/Pictures/Wallpapers/f7478725-549e-43e8-a50a-fb593ca2da90.jpeg' 

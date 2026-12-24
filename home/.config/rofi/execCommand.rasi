@@ -1,0 +1,107 @@
+@import "themes/colors.rasi"
+
+configuration {
+    show-icons:          true;
+    drun-display-format: "{name}";
+    font:                "JetBrainsMono Nerd Font 11";
+}
+
+* {
+    background-color:    transparent;
+    text-color:          @fg;
+}
+
+window {
+    transparency:        "real";
+    location:            center;
+    anchor:              center;
+    width:               460px;
+    background-color:    @bg;
+    border:              2px;
+    border-color:        @bg-surface;
+    border-radius:       14px;
+}
+
+mainbox {
+    background-color:    transparent;
+    spacing:             0px;
+    children:            [ "inputbar", "listview" ];
+}
+
+inputbar {
+    background-color:    @bg-alt;
+    border:              0px 0px 1px 0px;
+    border-color:        @bg-surface;
+    border-radius:       14px 14px 0px 0px;
+    padding:             10px 12px;
+    spacing:             10px;
+    children:            [ "prompt", "entry" ];
+}
+
+prompt {
+    text-color:          @hl;
+    font:                "JetBrainsMono Nerd Font 12";
+    vertical-align:      0.5;
+    str:                 "";
+}
+
+entry {
+    text-color:          @fg;
+    placeholder:         "Buscar aplicaciones...";
+    placeholder-color:   @fg-alt;
+    cursor:              text;
+    vertical-align:      0.5;
+}
+
+listview {
+    background-color:    transparent;
+    columns:             1;
+    lines:               6;
+    cycle:               true;
+    dynamic:             true;
+    scrollbar:           false;
+    layout:              vertical;
+    spacing:             4px;
+    padding:             8px;
+    fixed-height:        false;
+}
+
+element {
+    background-color:    transparent;
+    text-color:          @fg;
+    orientation:         horizontal;
+    padding:             8px 10px;
+    spacing:             10px;
+    border-radius:       10px;
+    border:              1px;
+    border-color:        transparent;
+    cursor:              pointer;
+}
+
+element normal.normal {
+    background-color:    transparent;
+    text-color:          @fg;
+}
+
+element selected.normal {
+    background-color:    #a7c0801f;
+    text-color:          @hl;
+    border-color:        #a7c08066;
+}
+
+element-icon {
+    background-color:    transparent;
+    text-color:          inherit;
+    size:                20px;
+    cursor:              inherit;
+    vertical-align:      0.5;
+}
+
+element-text {
+    background-color:    transparent;
+    text-color:          inherit;
+    cursor:              inherit;
+    vertical-align:      0.5;
+    horizontal-align:    0.0;
+    highlight:           bold;
+}

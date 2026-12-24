@@ -1,0 +1,12 @@
+{
+  "mango/window": {
+    "format": "{}",
+    "max-length": 38,
+    "icon": false,
+    "rewrite": {
+      "(.*) — Zen Browser": "󰈹 $1",
+      "(.*) - Discord": "  $1",
+      "st-wl": "  Simple Terminal"
+    }
+  }
+}

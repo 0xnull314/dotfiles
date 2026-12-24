@@ -1,0 +1,36 @@
+// -*- mode: jsonc -*-
+{
+    "position": "top",
+    "exclusive": true,
+    "passthrough": false,
+    "height": 34,
+    "margin-top": 6,
+    "margin-left": 6,
+    "margin-right": 6,
+    "margin-bottom": 0,
+    "spacing": 8,
+    "reload_style_on_change": true,
+
+    "include": [
+        "~/.config/waybar/modules/artix.jsonc",
+        "~/.config/waybar/modules/workspaces.jsonc",
+        "~/.config/waybar/modules/window.jsonc",
+        "~/.config/waybar/modules/system.jsonc",
+        "~/.config/waybar/modules/power.jsonc"
+    ],
+
+    "modules-left": [
+        "custom/artix",
+        "mango/workspaces",
+        "mango/layout"
+    ],
+
+    "modules-center": [
+        "mango/window"
+    ],
+
+    "modules-right": [
+        "group/system",
+        "custom/power"
+    ]
+}

@@ -1,0 +1,8 @@
+{
+    "custom/power": {
+        "format": "",
+        "tooltip": true,
+        "tooltip-format": "Power Menu",
+        "on-click": "%HOME%/.config/waybar/scripts/power"
+    }
+}

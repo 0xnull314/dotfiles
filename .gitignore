@@ -1,0 +1,18 @@
+# Secretos y datos personales (nunca versionar)
+home/.config/opencode/
+home/.config/zen/
+home/.config/antigravity/
+home/.local/share/keyrings/
+home/.zsh_history
+home/.bash_history
+home/.Xauthority
+*.pem
+*.key
+*.sqlite
+.env
+
+# Caches / binarios generados
+*.zwc
+.zcompdump
+__pycache__/
+*.pyc

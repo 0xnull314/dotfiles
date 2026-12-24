@@ -1,0 +1,6 @@
+bennu-bin
+mangowm-git
+paru
+weylus-bin
+yapfast-nightly-bin
+zen-browser-bin
